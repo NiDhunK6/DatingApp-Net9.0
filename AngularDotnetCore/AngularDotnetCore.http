@@ -1,0 +1,6 @@
+@AngularDotnetCore_HostAddress = http://localhost:5144
+
+GET {{AngularDotnetCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
